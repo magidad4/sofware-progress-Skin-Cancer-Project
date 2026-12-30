@@ -1,0 +1,20 @@
+Feature,Importance
+num__age,0.5690404175853272
+cat__localization_lower extremity,0.09247159676505569
+cat__localization_face,0.05391146811020457
+cat__localization_trunk,0.046845416190933145
+cat__localization_abdomen,0.034357419100968276
+cat__localization_back,0.03332442390615199
+cat__localization_upper extremity,0.03077866783198819
+cat__sex_female,0.030433652551550543
+cat__sex_male,0.027642610211046505
+cat__localization_chest,0.01688321594786142
+cat__localization_hand,0.013506348934704825
+cat__localization_foot,0.012493138155900202
+cat__localization_scalp,0.010852684181682299
+cat__localization_neck,0.009233965157846118
+cat__localization_unknown,0.006982207035079424
+cat__localization_genital,0.005143052102172091
+cat__localization_ear,0.004266865842321329
+cat__sex_unknown,0.0016914621826063048
+cat__localization_acral,0.00014138820659994927
